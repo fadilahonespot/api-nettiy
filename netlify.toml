@@ -1,0 +1,14 @@
+[functions]
+directory = "netlify/functions"
+node_bundler = "esbuild"
+
+[[redirects]]
+from = "/api/books/*"
+to = "/.netlify/functions/books/:splat"
+status = 200
+
+[[redirects]]
+from = "/api/migrate"
+to = "/.netlify/functions/migrate"
+status = 200
+
